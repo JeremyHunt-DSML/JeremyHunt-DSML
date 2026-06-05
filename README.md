@@ -13,6 +13,7 @@ I am passionate about leveraging data to uncover hidden insights, build robust p
 * **Tools & Environments:** Jupyter, Git/GitHub
 
 ### 🚀 What I'm Building
+* 🖥️ Profiling cloud GPU failures with unsupervised learning in my [GPU Failure-Mode Profiling](https://github.com/JeremyHunt-DSML/gpu-failure-mode-profiling) project, which found that ~80% of job failures trace back to initialization.
 * 🎓 Documenting my academic journey through [applied graduate coursework](https://github.com/JeremyHunt-DSML/grad-school-exercises) focusing on classification models and sentiment analysis.
 * 🏥 Training machine learning pipelines, such as my [CDC Obesity Prediction](https://github.com/JeremyHunt-DSML/cdc-obesity-prediction) project.
 * 🎬 Exploring data analytics with my [Box Office ROI Analysis](https://github.com/JeremyHunt-DSML/box-office-roi-analysis).
