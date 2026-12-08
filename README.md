@@ -20,6 +20,7 @@ I am passionate about leveraging data to uncover hidden insights, build robust p
 * 🏥 Training machine learning pipelines, such as my [CDC Obesity Prediction](https://github.com/JeremyHunt-DSML/cdc-obesity-prediction) project.
 * 🎬 Exploring data analytics with my [Box Office ROI Analysis](https://github.com/JeremyHunt-DSML/box-office-roi-analysis).
 * 📊 Turning raw data into decisions in my [Data Storytelling Gallery](https://github.com/JeremyHunt-DSML/data-storytelling-gallery), with five visual stories built in Python, R, and Power BI.
+* 💼 Making the case for employer-paid childcare at a (fictional) Utah manufacturer in my [Wasatch Childcare Business Case](https://github.com/JeremyHunt-DSML/wasatch-childcare-business-case), complete with a [live dashboard](https://jeremyhunt-dsml.github.io/wasatch-childcare-business-case/), a deck, and a narrated walkthrough.
 
 ### ⚡ Outside of Code
 When I'm not training models or engineering solutions, you can usually find me tinkering with some kind of technology or another, reading the latest Dungeon Crawler Carl novel, cheering for the Bills with a grill nearby, or out for a run. 
