@@ -16,7 +16,7 @@ I am passionate about leveraging data to uncover hidden insights, build robust p
 ### 🚀 What I'm Building
 * ✈️ Predicting how many flights a jet engine has left with my [Turbofan RUL Prediction](https://github.com/JeremyHunt-DSML/turbofan-rul-prediction) project, where a tuned Random Forest cut dangerously late predictions by over a third.
 * 🖥️ Profiling cloud GPU failures with unsupervised learning in my [GPU Failure-Mode Profiling](https://github.com/JeremyHunt-DSML/gpu-failure-mode-profiling) project, which found that ~80% of job failures trace back to initialization.
-* 🎓 Documenting my academic journey through [applied graduate coursework](https://github.com/JeremyHunt-DSML/grad-school-exercises) focusing on classification models and sentiment analysis.
+* 🎓 Sharpening the fundamentals in my [Applied ML Notebooks](https://github.com/JeremyHunt-DSML/applied-ml-notebooks): IMDb sentiment analysis, PCA and feature selection, and hyperparameter tuning with grid search.
 * 🏥 Training machine learning pipelines, such as my [CDC Obesity Prediction](https://github.com/JeremyHunt-DSML/cdc-obesity-prediction) project.
 * 🎬 Exploring data analytics with my [Box Office ROI Analysis](https://github.com/JeremyHunt-DSML/box-office-roi-analysis).
 * 📊 Turning raw data into decisions in my [Data Storytelling Gallery](https://github.com/JeremyHunt-DSML/data-storytelling-gallery), with five visual stories built in Python, R, and Power BI.
