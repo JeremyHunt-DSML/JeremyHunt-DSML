@@ -15,9 +15,10 @@ I am passionate about leveraging data to uncover hidden insights, build robust p
 
 ### 🚀 What I'm Building
 * ✈️ Predicting how many flights a jet engine has left with my [Turbofan RUL Prediction](https://github.com/JeremyHunt-DSML/turbofan-rul-prediction) project, where a tuned Random Forest cut dangerously late predictions by over a third.
-* 🖥️ Profiling cloud GPU failures with unsupervised learning in my [GPU Failure-Mode Profiling](https://github.com/JeremyHunt-DSML/gpu-failure-mode-profiling) project, which found that ~80% of job failures trace back to initialization.
+* 🖥️ Profiling cloud GPU failures with unsupervised learning in my [GPU Failure-Mode Profiling](https://github.com/JeremyHunt-DSML/gpu-failure-mode-profiling) project, where failed jobs were far more likely than healthy ones to barely touch the GPU (82.5% vs. 31.1%).
+* 🏈 Checking whether Orchard Park weather really rattles kickers in my [NFL Field Goals and Weather](https://github.com/JeremyHunt-DSML/nfl-field-goal-weather) project, which comes with [KickLab](https://jeremyhunt-dsml.github.io/nfl-field-goal-weather/demo/KickLab.html), a simulator where you can try your own kick.
 * 🎓 Sharpening the fundamentals in my [Applied ML Notebooks](https://github.com/JeremyHunt-DSML/applied-ml-notebooks): IMDb sentiment analysis, PCA and feature selection, and hyperparameter tuning with grid search.
-* 🏥 Training machine learning pipelines, such as my [CDC Obesity Prediction](https://github.com/JeremyHunt-DSML/cdc-obesity-prediction) project.
+* 🏥 Finding which groups have high obesity rates in my [CDC Obesity Prediction](https://github.com/JeremyHunt-DSML/cdc-obesity-prediction) project, where adding the state took accuracy from 77% to 86% and fancier models barely helped.
 * 🎬 Exploring data analytics with my [Box Office ROI Analysis](https://github.com/JeremyHunt-DSML/box-office-roi-analysis).
 * 📊 Turning raw data into decisions in my [Data Storytelling Gallery](https://github.com/JeremyHunt-DSML/data-storytelling-gallery), with five visual stories built in Python, R, and Power BI.
 * 💼 Making the case for employer-paid childcare at a (fictional) Utah manufacturer in my [Wasatch Childcare Business Case](https://github.com/JeremyHunt-DSML/wasatch-childcare-business-case), complete with a [live dashboard](https://jeremyhunt-dsml.github.io/wasatch-childcare-business-case/), a deck, and a narrated walkthrough.
